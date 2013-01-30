@@ -1,0 +1,1 @@
+I knew about [[wikis|wiki]] long before I knew about Ward Cunningham. He created the first wiki, and he is still tinkering with the concept in really insane ways. His new project is called [Smallest Federated Wiki](https://github.com/WardCunningham/Smallest-Federated-Wiki).
