@@ -1,6 +1,6 @@
-The term "hypertext" was coined by [[Ted Nelson]]. 
-
 "The hypertext reader," writes [[Lev Manovich]], "is like Robinson Crusoe, walking through the sand and water, picking up a navigation journal, a rotten fruit, an instrument whose purpose he does now know; leaving imprints in the sand, which, like computer hyperlinks, follow from one found object to another."
+
+The term "hypertext" was coined by [[Ted Nelson]]. 
 
 Wikipedia defines hypertext as such:
 
