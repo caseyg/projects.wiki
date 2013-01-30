@@ -1,4 +1,4 @@
-Wikipedi is a fitting [place to go](http://en.wikipedia.org/wiki/Wiki) for a definition of a wiki:
+Wikipedia is a fitting [place to go](http://en.wikipedia.org/wiki/Wiki) for a definition of a wiki:
 
 > a website which allows its users to add, modify, or delete its content via a web browser usually using a simplified markup language or a rich-text editor. Wikis are powered by wiki software. Most are created collaboratively.
 
