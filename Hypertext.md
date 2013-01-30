@@ -1,0 +1,7 @@
+The term "hypertext" was coined by [[Ted Nelson]]. 
+
+"The hypertext reader," writes [[Lev Manovich]], "is like Robinson Crusoe, walking through the sand and water, picking up a navigation journal, a rotten fruit, an instrument whose purpose he does now know; leaving imprints in the sand, which, like computer hyperlinks, follow from one found object to another."
+
+Wikipedia defines hypertext as such:
+
+> "text displayed on a computer display or other electronic device with references (hyperlinks) to other text that the reader can immediately access, usually by a mouse click, keypress sequence or by touching the screen. Apart from text, hypertext is sometimes used to describe tables, images and other presentational content forms with hyperlinks. Hypertext is the underlying concept defining the structure of the World Wide Web. It enables an easy-to-use and flexible connection and sharing of information over the Internet."
