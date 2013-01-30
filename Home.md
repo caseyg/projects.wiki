@@ -1,1 +1,1 @@
-This is Casey's Projects wiki.
+This is Casey's Projects [[wiki]].
