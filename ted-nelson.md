@@ -1,5 +1,6 @@
 [[follow.png]]
 
+[[nelson.png]]
 
 ***
 Wired Magazine Issue 3.06 | Jun 1995
