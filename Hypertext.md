@@ -1,4 +1,4 @@
-"The hypertext reader is like Robinson Crusoe, walking through the sand and water, picking up a navigation journal, a rotten fruit, an instrument whose purpose he does now know; leaving imprints in the sand, which, like computer hyperlinks, follow from one found object to another." —Lev Manovich
+"The hypertext reader is like Robinson Crusoe, walking through the sand and water, picking up a navigation journal, a rotten fruit, an instrument whose purpose he does now know; leaving imprints in the sand, which, like computer hyperlinks, [[follow|Ted Nelson]] from one found object to another." —Lev Manovich
 
 The term "hypertext" was coined by [[Ted Nelson]]. 
 
