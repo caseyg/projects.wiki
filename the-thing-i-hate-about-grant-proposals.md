@@ -1,1 +1,7 @@
-they're stupid
+They're stupid.
+
+Not that this class is _about_ Walid, but I was talking to somebody about how this class is pretty specific, despite the boundlessness of projects, that my friends from middle school who I told about this class made a face like they almost couldn't comprehend and then spaced out and returned to talking about their jobs and food and college football.
+
+It's fun to think about art economies. Economies. Global capitalism. Systems of control and power. I like Walid's research and methodologies. For lack of a better word spiel. But art economies also have this pretension that will only be interesting when they can measure it like they can now hedge bets/funds on Picasso vs. Matisse. Art derivatives, affect derivatives. They can trade money based on clouds (literally, weather...it's lucrative) why not, um, social and cultural capital or wutevr.
+
+At a Creative Time Summit (lol) I asked Andrea Frasier about the limits of institutional critique. When does it get boring? "I don't relate to that question." Was her response. Maybe it doesn't get boring. For her. Or if you're really good at it. I can see not getting bored of it. I'm not. But I can also see the perspective of those who recognize it for the bottomless pit of nothing that it is. Pointless. Move on. Attacking a weak target. Do your work.
