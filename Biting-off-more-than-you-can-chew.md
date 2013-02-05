@@ -1,0 +1,1 @@
+Fuck yeah I want to do it! People have told me not to. That's probably why I want to. Make a project smaller so you can progress? So it can be a commodity? If you can show your work on an infinite project then you're helpable teachable what's not to like? I reject a lack of loose ends.
