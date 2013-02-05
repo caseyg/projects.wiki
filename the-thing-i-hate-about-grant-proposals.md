@@ -1,6 +1,6 @@
 They're stupid.
 
-Not that this class is _about_ Walid, but I was talking to somebody about how this class is pretty specific, despite the boundlessness of projects, that my friends from middle school who I told about this class made a face like they almost couldn't comprehend and then spaced out and returned to talking about their jobs and food and college football.
+Not that this class is _about_ Walid, but I was talking to somebody about how this class is pretty specific, despite the boundlessness of projects, so much so that my friends from middle school who I told about this class made a face like they almost couldn't comprehend and then spaced out and returned to talking about their jobs and food and college football.
 
 It's fun to think about art economies. Economies. Global capitalism. Systems of control and power. I like Walid's research and methodologies. For lack of a better word spiel. But art economies also have this pretension that will only be interesting when they can measure it like they can now hedge bets/funds on Picasso vs. Matisse. Art derivatives, affect derivatives. They can trade money based on clouds (literally, weather...it's lucrative) why not, um, social and cultural capital or wutevr.
 
