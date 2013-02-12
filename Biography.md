@@ -36,7 +36,8 @@ You could enter from search, or be following along on a network, or be looking f
 <a href="http://www.youtube.com/watch?v=fgJ65MnD30Q">The Casey Gollan Experience</a>, <a href="https://www.facebook.com/pages/Casey-Gollans-SnaggleTooth/150515317523">Casey Gollan's Snaggle Tooth</a>, <a href="http://fuckyeahcaseygollan.tumblr.com">Fuck Yeah Casey Gollan</a>
 
 ## Biography as database
-I'm suspicious of narrative bios, but if narratives were a pie I would have a slice, I'd just want to put it in an electric blender first, or build a centrifuge to stratify the ingredients. But, to a certain extent, they can't be uncombined. They're cooked. Narrative is how humans retain data. (Find that quote.)
+I'm suspicious of narrative bios, but if narratives were a pie I would have a slice, I'd just want to put it in an electric blender first, or build a centrifuge to stratify the ingredients. But, to a certain extent, they can't be uncombined. They're cooked. Stories are how humans encode knowledge for transmission. (Find that quote.)
+In the show 24 they treat suspects like databases with information to be extracted. (Talked about this in my 2nd presentation.)
 Spun around by the electric brain.
 Multiple views.
 Breaking out of templates and archetypes which are visual, structural, and economic.
