@@ -1,6 +1,6 @@
 ## What is a biography? 
 
-You're probably going to be sorry you asked. This is exactly what I meant when I was babbling about how I work like a donut: thinking about structures and systems over content in the way that donuts have a hole at their core. You could design a biography without having lived a life. [[That's a [hang-up I have with Projects|the-thing-i-hate-about-grant-proposals]] as a class.)
+You're probably going to be sorry you asked. This is exactly what I meant when I was babbling about how I work like a donut: thinking about structures and systems over content in the way that donuts have a hole at their core. You could design a biography without having lived a life. That's a [[hang-up I have with Projects|the-thing-i-hate-about-grant-proposals]] as a class.)
 
 ## On editing and self-loathing
 
