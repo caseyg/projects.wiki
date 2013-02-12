@@ -12,10 +12,28 @@ Casey Alexander Gollan was 7 years old when be wrote this book. His favorite sub
 
 ## Stupid Art Bio
 
-## Less Stupid Art Bio
+> Casey Gollan was born in 1991 in Los Angeles, California. He lives in New York where he is about to finish studying at Cooper Union — if the administration decides to grant him a degree after all the trouble he’s caused them.
+
+> His work crosses wires between autobiographical writing, system design, software studies, trolling, activism, and idleness. He has written about software as politics for Rhizome.org and post-internet art for Pooool.info.
+
+## Less Stupid Art Bio (by Tyler Berrier)
+
+> Casey was born in LA. After failing as a child star the family packed up and moved to the New York suburbs in hopes that his younger sister Niki could make it on Broadway. After finding himself one night in the East Village, Casey discovered that there is actually more to nothing than most think. Since then Casey has spent most of his time in the void creating PDFs and preaching the gospel of Github. Casey is adept at using the computer and has a lot of thoughts about the internet and administrative bloat. When he isn’t impersonating Lana Del Rey, Casey is most likely found creating the world he wants to live in at the beach. Going from bloat to boat, Casey splits his time between a condo in Boca and a Williamsburg flat. Casey has no children. 
 
 ## Just Links
 You could enter from search, or be following along on a network, or be looking for me.
+
+### Other Casey Gollan that _are_ me
+
+<a href="http://twitter.com/caseyg">Twitter</a>, <a href="http://facebook.com/caseygollan">Facebook</a>, <a href="http://reading.am/CaseyG">Reading</a>, <a href="http://pinboard.in/u:caseygollan">Pinboard</a>, <a href="http://notes.caseyagollan.com">Tumblr</a>, <a href="http://mlkshk.com/user/CaseyG">Mlkshk</a>, <a href="http://rhizome.org/profiles/caseyg/">Rhizome</a>, <a href="http://stellar.io/caseyg">Stellar</a>, <a href="http://readmill.com/CaseyG">Readmill</a>, <a href="https://github.com/caseyg">Github</a>, <a href="http://last.fm/user/caseygollan">Last.fm</a>, <a href="http://www.quora.com/Casey-Gollan">Quora</a>, <a href="http://dribbble.com/CaseyG">Dribbble</a>, <a href="https://findings.com/caseyg">Findings</a>, <a href="https://kindle.amazon.com/profile/Casey-Gollan/1239626">Kindle</a>, <a href="http://flickr.com/photos/caseygollan">Flickr</a>, <a href="http://www.metafilter.com/user/120538">Metafilter</a>, <a href="https://plus.google.com/100255343223702366343">Google+</a>
+
+### Other Casey Gollans that are _not_ me
+
+[Australian Business Coach](http://www.caseygollan.com.au), <a href="http://www.myspace.com/lost.rocker">"Lost Rocker"</a>
+
+### Fan art
+
+<a href="http://www.youtube.com/watch?v=fgJ65MnD30Q">The Casey Gollan Experience</a>, <a href="https://www.facebook.com/pages/Casey-Gollans-SnaggleTooth/150515317523">Casey Gollan's Snaggle Tooth</a>, <a href="http://fuckyeahcaseygollan.tumblr.com">Fuck Yeah Casey Gollan</a>
 
 ## Biography as database
 I'm suspicious of narrative bios, but if narratives were a pie I would have a slice, I'd just want to put it in an electric blender first, or build a centrifuge to stratify the ingredients. But, to a certain extent, they can't be uncombined. They're cooked. Narrative is how humans retain data. (Find that quote.)
