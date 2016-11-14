@@ -26,34 +26,45 @@ Casey Alexander Gollan was 7 years old when be wrote this book. His favorite sub
 
 > Casey was born in LA. After failing as a child star the family packed up and moved to the New York suburbs in hopes that his younger sister Niki could make it on Broadway. After finding himself one night in the East Village, Casey discovered that there is actually more to nothing than most think. Since then Casey has spent most of his time in the void creating PDFs and preaching the gospel of Github. Casey is adept at using the computer and has a lot of thoughts about the internet and administrative bloat. When he isn’t impersonating Lana Del Rey, Casey is most likely found creating the world he wants to live in at the beach. Going from bloat to boat, Casey splits his time between a condo in Boca and a Williamsburg flat. Casey has no children. 
 
-## [BHQFU Bio](http://bhqfu.org/class/they-cant-kill-us-all-conversations-on-education-2)
+## [BHQFU Bio](http://bhqfu.org/class/they-cant-kill-us-all-conversations-on-education-2) (Fall 2013)
 
-Casey Gollan
-Twitter: @CaseyG
-Website: http://caseyagollan.com
-Email: caseygollan@gmail.com
+> Casey Gollan
+> Twitter: @CaseyG
+> Website: http://caseyagollan.com
+> Email: caseygollan@gmail.com
 
-## [SFPC Bio](http://sfpc.io/people/casey-gollan/)
+## [SFPC Bio](http://sfpc.io/people/casey-gollan/) (Fall 2013)
 
-Casey helped start the school and handles operations. Previously, he studied art and design at Cooper Union. He works with Free Cooper Union to spread the idea of “Free Education to All,” and come up with ways to help people let go of broken/doomed paradigms. In 2013 he was a fellow at BHQFU, organizing around issues of education and student activism.
+> Casey helped start the school and handles operations. Previously, he studied art and design at Cooper Union. He works with Free Cooper Union to spread the idea of “Free Education to All,” and come up with ways to help people let go of broken/doomed paradigms. In 2013 he was a fellow at BHQFU, organizing around issues of education and student activism.
 
-## [VLC Bio](http://www.veralistcenter.org/engage/people/1991/victoria-sobel-and-casey-gollan/)
+## [VLC Bio](http://www.veralistcenter.org/engage/people/1991/victoria-sobel-and-casey-gollan/) (Fall 2015)
 
-Victoria Sobel and Casey Gollan are 2015-2017 Vera List Center Fellows, whose project is part of the Vera List Center's Post Democracy cycle of programs.
+> Victoria Sobel and Casey Gollan are 2015-2017 Vera List Center Fellows, whose project is part of the Vera List Center's Post Democracy cycle of programs.
 
-Victoria Sobel and Casey Gollan's work grapples with incoherence, non-aspiration, and compromise in the face of entropic institutions, systems, and paradigms. During their fellowship, they will explore alternative models of student governance, transparency, and accountability, informed by their ongoing engagement around the controversial introduction of tuition at Cooper Union, their alma mater. With deep commitment to the possibility of reform and resistance from within educational institutions that are subject to increasing pressures to corporatize, they will enact new forms of collaboration and organizing that stretch the limits of institutional critique, calling for a shared space of "para-institutionality."
+> Victoria Sobel and Casey Gollan's work grapples with incoherence, non-aspiration, and compromise in the face of entropic institutions, systems, and paradigms. During their fellowship, they will explore alternative models of student governance, transparency, and accountability, informed by their ongoing engagement around the controversial introduction of tuition at Cooper Union, their alma mater. With deep commitment to the possibility of reform and resistance from within educational institutions that are subject to increasing pressures to corporatize, they will enact new forms of collaboration and organizing that stretch the limits of institutional critique, calling for a shared space of "para-institutionality."
 
-They are two of the many co-founders of Free Cooper Union, which coordinated direct actions and creative interventions framing the college's tuition crisis as part of a national debate on higher education. Free Cooper Union is featured in the nationally aired documentary Ivory Tower (2014), and has been covered by the New York Times, Blouin Artinfo, Hyperallergic, artnet, ARTnews, The New York Review of Books, the New Yorker, and numerous other publications. Sobel and Gollan continue this work para-institutionally, through groups, across constituencies, and as individuals. They recently contributed to "Class Dismissed: A Roundtable on Art School, USC, and Cooper Union" for Artforum (2015).
+> They are two of the many co-founders of Free Cooper Union, which coordinated direct actions and creative interventions framing the college's tuition crisis as part of a national debate on higher education. Free Cooper Union is featured in the nationally aired documentary Ivory Tower (2014), and has been covered by the New York Times, Blouin Artinfo, Hyperallergic, artnet, ARTnews, The New York Review of Books, the New Yorker, and numerous other publications. Sobel and Gollan continue this work para-institutionally, through groups, across constituencies, and as individuals. They recently contributed to "Class Dismissed: A Roundtable on Art School, USC, and Cooper Union" for Artforum (2015).
 
-## [Ox Talk Bio](http://www.oxbowschool.org/calendar)
+## Between Bridges Bio (January 2016)
 
-Casey Gollan OS17 comes full-circle returning as Oxbow's Alumni Visiting Artist Lecturer
+> New York-based artists Victoria Sobel and Casey Gollan are two of the many co-founders of student-led activist group Free Cooper Union (2012), which coordinated direct actions and interventions framing the historic New York art school's recent tuition crisis as part of a larger debate on financial systems, debt and education in the United States.
+ 
+> Their work grapples with incoherence, non-aspiration, and compromise in the face of entropic institutions, systems, and paradigms. Citing the need for a shared space of "para-institutionality,” they are committed to the possibility of reform and resistance from within educational institutions that are subject to increasing pressures to corporatize, seeking to enact new forms of collaboration and organizing that exceed the limits of institutional critique.
+ 
+> While continuing to engage directly with Cooper Union as an institution through modes of alternative governances, cultural shifts, and redefined art education curriculum, their current research investigates the broader entanglement of education and finance with subjects such as the cloud, artificial intelligences, and poetics.
+ 
+> Consider the obliquessence, consider the walk, consider the incidental inconceivability of knowing the full scope of possibility. What’s provocative these days? None of this being "acceptable." Unethical opportunism. Let’s make sure to raise the questions. Let’s. People usually don’t build a ship while sailing.
 
-Along with collaborator Victoria Sobel, he is currently a 2015–17 Fellow at The New School’s Vera List Center for Art and Politics, and a Fall 2016 visiting artist at The Cooper Union School of Art.
 
-In the face of the banality of corporate restructuring, Sobel and Gollan LARP a means of building culture that is activated, distributed, and durational. Addressing the incisive mission-creep of cultural institutions, they entertain both the inevitability of financialization, as well as the interminable possibility of resituating systems. Their recent projects include print and digital publications, a construction-themed Block Party, and a month-long community residency.. Their ongoing research investigates the broad entanglement of culture, education, and finance with subjects such as the cloud, artificial intelligences, and poetics.
+## [Ox Talk Bio](http://www.oxbowschool.org/calendar) (November 2016)
 
-Gollan’s design practice — considering the intermediation of technology and everyday life — is based out of Orbital. He has written critically about design and technology for Rhizome and Poool, participated in Triple Canopy’s networked publishing intensive, and experimented with open-source administration as part of the School for Poetic Computation. Recent work includes an ongoing collaboration with design researcher Sara Hendren, director of the Adaptation + Ability Group at Olin College. Their project Engineering at Home will be included in an exhibition on the future of design at the Victoria & Albert Museum in London in 2017.
+> Casey Gollan OS17 comes full-circle returning as Oxbow's Alumni Visiting Artist Lecturer
+
+> Along with collaborator Victoria Sobel, he is currently a 2015–17 Fellow at The New School’s Vera List Center for Art and Politics, and a Fall 2016 visiting artist at The Cooper Union School of Art.
+
+> In the face of the banality of corporate restructuring, Sobel and Gollan LARP a means of building culture that is activated, distributed, and durational. Addressing the incisive mission-creep of cultural institutions, they entertain both the inevitability of financialization, as well as the interminable possibility of resituating systems. Their recent projects include print and digital publications, a construction-themed Block Party, and a month-long community residency.. Their ongoing research investigates the broad entanglement of culture, education, and finance with subjects such as the cloud, artificial intelligences, and poetics.
+
+> Gollan’s design practice — considering the intermediation of technology and everyday life — is based out of Orbital. He has written critically about design and technology for Rhizome and Poool, participated in Triple Canopy’s networked publishing intensive, and experimented with open-source administration as part of the School for Poetic Computation. Recent work includes an ongoing collaboration with design researcher Sara Hendren, director of the Adaptation + Ability Group at Olin College. Their project Engineering at Home will be included in an exhibition on the future of design at the Victoria & Albert Museum in London in 2017.
 
 caseygollan.com
 
