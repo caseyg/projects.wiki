@@ -1,0 +1,5 @@
+simile
+
+metaphor
+
+pataphor
