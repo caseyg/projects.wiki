@@ -10,6 +10,12 @@ I'm tired of editing. Bios are a living document, if you let them be. You could 
 
 Casey Alexander Gollan was 7 years old when be wrote this book. His favorite subject is computer. He likes to play soccer, kickball and basketball. He likes nature and wants a dog. He is allergic to cats and is nice to animals. He also likes making new friends.
 
+![](../raw/master/bio-7.jpg)
+
+## 9 years old?
+
+![](../raw/master/bio-9.jpg)
+
 ## Stupid Art Bio
 
 > Casey Gollan was born in 1991 in Los Angeles, California. He lives in New York where he is about to finish studying at Cooper Union — if the administration decides to grant him a degree after all the trouble he’s caused them.
