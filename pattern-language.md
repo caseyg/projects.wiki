@@ -1,3 +1,5 @@
+A programming concept and 1977 book by Christopher Alexander, which takes the form of a proto-[[wiki]] in spite of being a printed and bound codex.
+
 from [Wikipedia/Pattern_language](https://en.wikipedia.org/wiki/Pattern_language):
 
 > A pattern language is a method of describing good design practices or patterns of useful organization within a field of expertise. The term was coined by architect Christopher Alexander and popularized by his book A Pattern Language.
