@@ -144,27 +144,27 @@ Feltron. Not Felton. If I were that guys grandpa I'd be so mad. Reductive. Aesth
 
 <p>What you're first greeted with when you load this site is not a list or a grid, but a <a href="/graph">Graph</a>. Every thing on this site is tagged with ideas, places, and people, which tie it (in this case literally) to other things. Instead of priviledging what's <em>new</em>, the graph reveals centrality and fringes. It's not the simplest way to look at things, but it evokes most viscerally the idea that everything is connected. I find <a href="http://en.wikipedia.org/wiki/Force-based_algorithms_(graph_drawing)">force-directed graphs</a> fascinating because they breathe a simulation of physics into data, giving information an appearance that is almost biological. Look how far we have come in terms of navigation: from a stolid grid to a teeming petri dish.</p>
 
-<p><img src="http://caseyagollan.com/content/about//graph.png" alt=""></p>
+<p><img src="../raw/master/0670.png" alt=""></p>
 
 <p>Hovering over things will highlight related ideas.</p>
 
-<p><img src="http://caseyagollan.com/content/about//graph-thing.png" alt=""></p>
+<p><img src="../raw/master/0669.png" alt=""></p>
 
 <p>Which allows you to wander, just by moving your mouse, from project to idea to project to idea.</p>
 
-<p><img src="http://caseyagollan.com/content/about//graph-tag.png" alt=""></p>
+<p><img src="../raw/master/0668.png" alt=""></p>
 
 <p>The second way of looking at things is called the <a href="/archive">Archive</a>: a more descriptive, sortable view that (unlike the graph) is capable of displaying chronology, but still emphasizes threads and connectedness.</p>
 
-<p><img src="http://caseyagollan.com/content/about//archive.png" alt=""></p>
+<p><img src="../raw/master/0666.png" alt=""></p>
 
 <p>Hovering over the tags at the bottom of each thing's card will preview a link to any related things. Clicking tags will bring forward all the projects along this thread and allow you to scroll along its course.</p>
 
-<p><img src="http://caseyagollan.com/content/about//archive-tag.png" alt=""></p>
+<p><img src="../raw/master/0665.png" alt=""></p>
 
 <p>You can also search ideas or navigate them like a list. Here is an isolated selection of projects tagged "sexy", with a thread guiding you down the page towards earlier sexy things.</p>
 
-<p><img src="http://caseyagollan.com/content/about//archive-search-tag.png" alt=""></p>
+<p><img src="../raw/master/0664.png" alt=""></p>
 
 <p><img src="http://caseyagollan.com/content/about//underconstruction.gif" style="float:left;margin-right:10px;margin-bottom:5px;"></p>
 
