@@ -109,7 +109,7 @@ Feltron. Not Felton. If I were that guys grandpa I'd be so mad. Reductive. Aesth
 
 <p>For years before its current incarnation, my website followed an archetype of many portfolios: a grid of thumbnails with project titles. Every time I did something that I wanted to share, I'd find myself hiding embarrassing old projects, shuffling things around, and adding whatever was new to the top. The site looked clean, but I never really liked it. In fact I <em>hated</em> it for making me feel like I always had to be chasing a tighter edit.</p>
 
-<p><img src="http://caseyagollan.com/content/about//old-site.png" alt=""></p>
+<p><img src="../raw/master/0671.png" alt=""></p>
 
 <p>As luck would have it, my website which I hated <a href="https://twitter.com/caseyg/status/209773035539013633">got hacked</a>  so that it was shuttling everyone to a shady Russian scam. Between my building dissatisfaction with the site and my discovery that the Russian bug had inserted itself into 6561 different PHP files on my server, I found the strength to hit <code>Delete All</code> and start again from scratch.</p>
 
@@ -166,8 +166,6 @@ Feltron. Not Felton. If I were that guys grandpa I'd be so mad. Reductive. Aesth
 
 <p><img src="../raw/master/0664.png" alt=""></p>
 
-<p><img src="http://caseyagollan.com/content/about//underconstruction.gif" style="float:left;margin-right:10px;margin-bottom:5px;"></p>
-
 <p>Two of the four ways I've designed in my head are ones that I'm not finished building yet. (If I had decided to wait until they were complete I'd probably never release this site at all.) Anyway, these four views are only a few of the experiments I can imagine running on my embarrasing, noisy personal database.</p>
 
 <p>The third view is a concession to streams: an infinitely scrolling page where the newest thing in the database loads first and you can just keep scrolling until you reach the oldest thing. No fidgety controls or taxonomies or navigation. No clicking required.</p>
@@ -201,7 +199,7 @@ Feltron. Not Felton. If I were that guys grandpa I'd be so mad. Reductive. Aesth
 
 <p>Even though I wanted to treat this iteration of the site more like a database than ever before, the biggest reason I like Stacey is that it uses no database or backend interface. A filesystem <em>is</em> a kind of database. This means that instead of logging in to a web interface (like with Wordpress or Indexhibit) to add new projects or update existing ones, I just throw text files, images, and other media into <a href="https://github.com/caseyg/caseyagollan.com/tree/master/content">neatly organized folders</a>. Stacey slurps up everything in these folders and runs it through <a href="https://github.com/caseyg/caseyagollan.com/tree/master/templates">templates</a> to spit out a website. Since Stacey's content structure runs off a familiar-old filesystem, nesting of folders makes complex ideas like sub-content and sub-content revisions possible to understand, manage, and execute in a really simple way.</p>
 
-<p><img src="http://caseyagollan.com/content/about//finder.png" alt=""></p>
+<p><img src="../raw/master/0667.png" alt=""></p>
 
 <p>I don't like using most web interfaces because I start to obsess over how bloated, ugly, and distracting they are. With Stacey I can just use any text editor. Because my content and templates are just files in folders, I don't feel locked into a particular system. The big databases spun up by sites run on a CMS like Wordpress make me feel like I have no exit (or, a painful one).</p>
 
