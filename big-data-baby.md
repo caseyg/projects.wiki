@@ -1,4 +1,4 @@
-![Jen Lowe at Deep Lab](http://opentranscripts.org/transcript/jen-lowe-deep-lab/) (transcribe by [Open Transcripts](http://opentranscripts.org)):
+[Jen Lowe at Deep Lab](http://opentranscripts.org/transcript/jen-lowe-deep-lab/) (transcribe by [Open Transcripts](http://opentranscripts.org)):
 
 > About two years ago I gave a talk at SXSW with Molly Steenson called The New Nature vs. Nurture and I intro­duced the Big Data Baby, which was the first baby to be pre­dict­ed by Big Data, by Target’s algo­rithms in par­tic­u­lar. And in fact the Big Data Baby was born to a teenage moth­er. And the baby was announced to her whole fam­i­ly, specif­i­cal­ly to the father of this teenage girl, by mar­ket­ing mate­ri­als that were sent by Target to the family’s address. Our faces are formed between two and three months, and so this Big Data Baby might’ve been iden­ti­fied by data before it’s face was even formed. 
 
